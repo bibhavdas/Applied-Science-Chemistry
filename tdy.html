@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Topic 2: Thermodynamics</title>
+    
+    <!-- LOAD MATHJAX -->
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-blue: #3498db;
+            --accent-green: #27ae60;
+            --bg-light: #f4f6f7;
+            --text-dark: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: var(--bg-light);
+        }
+
+        h2.topic-header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 15px 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .question-card {
+            background: white;
+            border-left: 5px solid var(--accent-blue);
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .question-text {
+            font-weight: 700;
+            font-size: 1.2em;
+            margin-bottom: 20px;
+            color: #2c3e50;
+        }
+
+        .btn-container {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        button {
+            border: none;
+            padding: 10px 20px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: transform 0.2s, box-shadow 0.2s;
+            font-size: 0.95em;
+        }
+
+        button:active {
+            transform: scale(0.98);
+        }
+
+        .btn-exam {
+            background-color: var(--accent-blue);
+            color: white;
+            box-shadow: 0 4px 10px rgba(52, 152, 219, 0.3);
+        }
+
+        .btn-detail {
+            background-color: var(--accent-green);
+            color: white;
+            box-shadow: 0 4px 10px rgba(39, 174, 96, 0.3);
+        }
+
+        .answer-box {
+            display: none;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 15px;
+            font-size: 1em;
+            line-height: 1.7;
+        }
+
+        .exam-answer {
+            background-color: #f0f8ff;
+            border: 1px solid #cceeff;
+            color: #2c3e50;
+        }
+
+        .detail-answer {
+            background-color: #e8f8f5;
+            border: 1px solid #c3e6cb;
+            color: #1e8449;
+        }
+
+        /* Tables and Lists */
+        ul { margin-top: 5px; margin-bottom: 5px; }
+        li { margin-bottom: 8px; }
+        
+        table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+        th, td { border: 1px solid #ddd; padding: 10px; text-align: left; }
+        th { background-color: #eaf6ff; }
+
+    </style>
+</head>
+<body>
+
+<h2 class="topic-header">Topic 2: Thermodynamics</h2>
+
+<!-- Question 1 -->
+<div class="question-card">
+    <div class="question-text">1. Define Path function and State function.</div>
+    <div class="btn-container">
+        <button class="btn-exam" onclick="toggleAns(this, 'exam')">Show Exam Answer</button>
+        <button class="btn-detail" onclick="toggleAns(this, 'detail')">Show Conceptual Explanation</button>
+    </div>
+    <div class="answer-box exam-answer">
+        <strong>Answer:</strong>
+        <br>
+        <table>
+            <tr>
+                <th>State Function</th>
+                <th>Path Function</th>
+            </tr>
+            <tr>
+                <td>A property whose value depends <strong>only on the initial and final state</strong> of the system.</td>
+                <td>A property whose value depends on the <strong>path taken</strong> to reach the final state.</td>
+            </tr>
+            <tr>
+                <td><strong>Examples:</strong> Internal Energy (\(U\)), Enthalpy (\(H\)), Pressure, Volume.</td>
+                <td><strong>Examples:</strong> Heat (\(q\)) and Work (\(w\)).</td>
+            </tr>
+        </table>
+    </div>
+    <div class="answer-box detail-answer">
+        <strong>Analogy:</strong><br>
+        Imagine climbing a mountain.
+        <ul>
+            <li><strong>State Function (Altitude):</strong> Whether you take a helicopter or hike up, your change in height (Altitude) is the same.</li>
+            <li><strong>Path Function (Effort/Steps):</strong> If you hike up, you take 10,000 steps. If you take a helicopter, you take 0 steps. The "work" depends on the path.</li>
+        </ul>
+    </div>
+</div>
+
+<!-- Question 2 -->
+<div class="question-card">
+    <div class="question-text">2. What is Heat and Enthalpy of a reaction?</div>
+    <div class="btn-container">
+        <button class="btn-exam" onclick="toggleAns(this, 'exam')">Show Exam Answer</button>
+    </div>
+    <div class="answer-box exam-answer">
+        <strong>Answer:</strong><br>
+        <ul>
+            <li><strong>Heat (\(q\)):</strong> It is the energy transferred between a system and its surroundings due to a temperature difference.</li>
+            <li><strong>Enthalpy (\(H\)):</strong> It is the total heat content of a system at constant pressure.
+                \[ H = U + PV \]
+                When a reaction happens in an open vessel (constant atmospheric pressure), the heat change is equal to the Enthalpy change (\(\Delta H\)).
+            </li>
+        </ul>
+    </div>
+</div>
+
+<!-- Question 3 -->
+<div class="question-card">
+    <div class="question-text">3. Why is the First Law of Thermodynamics called "Conservation of Energy"?</div>
+    <div class="btn-container">
+        <button class="btn-exam" onclick="toggleAns(this, 'exam')">Show Exam Answer</button>
+        <button class="btn-detail" onclick="toggleAns(this, 'detail')">Show Conceptual Explanation</button>
+    </div>
+    <div class="answer-box exam-answer">
+        <strong>Answer:</strong><br>
+        The mathematical statement of the First Law is:
+        \[ \Delta U = q + w \]
+        This equation shows that the change in internal energy (\(\Delta U\)) is exactly equal to the heat supplied (\(q\)) plus the work done (\(w\)).
+        <br><br>
+        This means energy is neither created nor destroyed; it is merely converted from one form to another. Hence, it is the law of Conservation of Energy.
+    </div>
+    <div class="answer-box detail-answer">
+        <strong>Concept:</strong><br>
+        Think of it as "Universe Accounting." 
+        <br>
+        If your bank account (Internal Energy) grows, money didn't magically appear. It either came from a deposit (Heat) or someone paying you for a job (Work). The math must balance perfectly.
+    </div>
+</div>
+
+<!-- Question 4 -->
+<div class="question-card">
+    <div class="question-text">4. Differentiate between Intensive and Extensive properties with examples.</div>
+    <div class="btn-container">
+        <button class="btn-exam" onclick="toggleAns(this, 'exam')">Show Exam Answer</button>
+        <button class="btn-detail" onclick="toggleAns(this, 'detail')">Show Conceptual Explanation</button>
+    </div>
+    <div class="answer-box exam-answer">
+        <strong>Answer:</strong><br>
+        <table>
+            <tr>
+                <th>Extensive Property</th>
+                <th>Intensive Property</th>
+            </tr>
+            <tr>
+                <td>Dependent on the <strong>amount of matter</strong> present in the system.</td>
+                <td><strong>Independent</strong> of the amount of matter.</td>
+            </tr>
+            <tr>
+                <td><strong>Examples:</strong> Mass, Volume, Internal Energy, Heat Capacity.</td>
+                <td><strong>Examples:</strong> Temperature, Pressure, Density, Boiling Point.</td>
+            </tr>
+        </table>
+    </div>
+    <div class="answer-box detail-answer">
+        <strong>The "Halving Test":</strong><br>
+        If you have a bucket of water and you pour half of it out:
+        <ul>
+            <li>Did the <strong>Mass</strong> change? Yes. (Extensive)</li>
+            <li>Did the <strong>Temperature</strong> change? No. (Intensive)</li>
+            <li>Did the <strong>Density</strong> change? No. (Intensive)</li>
+        </ul>
+    </div>
+</div>
+
+<!-- Question 5 -->
+<div class="question-card">
+    <div class="question-text">5. Explain Joule's Experiment and its conclusion.</div>
+    <div class="btn-container">
+        <button class="btn-exam" onclick="toggleAns(this, 'exam')">Show Exam Answer</button>
+        <button class="btn-detail" onclick="toggleAns(this, 'detail')">Show Conceptual Explanation</button>
+    </div>
+    <div class="answer-box exam-answer">
+        <strong>Answer:</strong><br>
+        Joule allowed an ideal gas to expand into a vacuum (Free Expansion).
+        <ul>
+            <li><strong>Work (\(w\) = 0):</strong> Since it expands into a vacuum, external pressure \(P_{ext} = 0\), so no work is done.</li>
+            <li><strong>Heat (\(q\) = 0):</strong> The container was insulated (Adiabatic).</li>
+            <li><strong>Result:</strong> By First Law, \(\Delta U = q + w = 0 + 0 = 0\).</li>
+        </ul>
+        <strong>Conclusion:</strong> Even though Volume changed, Internal Energy (\(U\)) did not change. This proves that for an ideal gas, \(U\) depends <strong>only on Temperature</strong>.
+    </div>
+    <div class="answer-box detail-answer">
+        <strong>Concept:</strong><br>
+        Usually, when gas expands, it "pushes" the air around it away. That pushing uses up energy, so the gas cools down.
+        <br><br>
+        In Joule's experiment, the gas expanded into NOTHING (vacuum). It didn't have to push anything. It didn't use any energy. So, it didn't cool down. Its energy stayed exactly the same.
+    </div>
+</div>
+
+<!-- Question 6 -->
+<div class="question-card">
+    <div class="question-text">6. Justify: "Work done in different adiabatic processes connecting two states is the same."</div>
+    <div class="btn-container">
+        <button class="btn-exam" onclick="toggleAns(this, 'exam')">Show Exam Answer</button>
+    </div>
+    <div class="answer-box exam-answer">
+        <strong>Answer:</strong><br>
+        <ol>
+            <li>In an adiabatic process, heat transfer \(q = 0\).</li>
+            <li>From the First Law: \(\Delta U = q + w \implies \Delta U = w\).</li>
+            <li>Internal Energy (\(U\)) is a <strong>State Function</strong>. This means the change \(\Delta U\) between two fixed states is constant/fixed.</li>
+            <li>Since \(\Delta U\) is fixed, the work done (\(w\)) must also be fixed and identical for all adiabatic paths.</li>
+        </ol>
+    </div>
+</div>
+
+<!-- Question 7 -->
+<div class="question-card">
+    <div class="question-text">7. Justify: "Isothermal reversible compression requires minimum work."</div>
+    <div class="btn-container">
+        <button class="btn-exam" onclick="toggleAns(this, 'exam')">Show Exam Answer</button>
+        <button class="btn-detail" onclick="toggleAns(this, 'detail')">Show Conceptual Explanation</button>
+    </div>
+    <div class="answer-box exam-answer">
+        <strong>Answer:</strong><br>
+        <strong>Compression</strong> means we are putting work IN to the system.
+        <ul>
+            <li>A <strong>Reversible</strong> process is the most efficient ideal process. It proceeds through a series of equilibrium states.</li>
+            <li>In compression, we have to overcome the internal gas pressure. In a reversible process, the external pressure is only infinitesimally larger than the gas pressure.</li>
+            <li>In an <strong>Irreversible</strong> process, we usually apply a sudden, large external pressure, which requires more Work to achieve the same volume change.</li>
+            <li>Therefore, Reversible Work is the <strong>minimum</strong> work required for compression.</li>
+        </ul>
+    </div>
+    <div class="answer-box detail-answer">
+        <strong>Analogy:</strong><br>
+        Imagine trying to close an overfilled suitcase.
+        <ul>
+            <li><strong>Irreversible (Sudden):</strong> You jump on it violently. You sweat a lot and waste energy fighting the air pockets. (More Work).</li>
+            <li><strong>Reversible (Slow):</strong> You gently press it down, millimeter by millimeter. You use the exact minimum amount of force needed at every second. (Minimum Work).</li>
+        </ul>
+    </div>
+</div>
+
+<!-- Question 8 -->
+<div class="question-card">
+    <div class="question-text">8. Derive the relationship: \(C_P - C_V = R\)</div>
+    <div class="btn-container">
+        <button class="btn-exam" onclick="toggleAns(this, 'exam')">Show Exam Answer</button>
+        <button class="btn-detail" onclick="toggleAns(this, 'detail')">Show Conceptual Explanation</button>
+    </div>
+    <div class="answer-box exam-answer">
+        <strong>Answer:</strong><br>
+        Start with the definition of Enthalpy:
+        \[ H = U + PV \]
+        For 1 mole of an ideal gas, \(PV = RT\). Substitute this in:
+        \[ H = U + RT \]
+        Differentiate the equation with respect to Temperature (\(T\)):
+        \[ \frac{dH}{dT} = \frac{dU}{dT} + R \]
+        By definition, \(C_P = \frac{dH}{dT}\) and \(C_V = \frac{dU}{dT}\). Substitute these values:
+        \[ C_P = C_V + R \]
+        \[ C_P - C_V = R \]
+    </div>
+    <div class="answer-box detail-answer">
+        <strong>Why is \(C_P\) bigger?</strong><br>
+        \(C_V\) is heating gas in a closed box (Constant Volume). All heat goes into raising the temperature.
+        <br><br>
+        \(C_P\) is heating gas in a balloon (Constant Pressure). The gas expands as it gets hot. The gas has to "pay" extra energy to push the balloon walls out. That "extra tax" is \(R\).
+    </div>
+</div>
+
+<!-- Question 9 -->
+<div class="question-card">
+    <div class="question-text">9. PV Plot for Isothermal & Adiabatic: Which is steeper?</div>
+    <div class="btn-container">
+        <button class="btn-exam" onclick="toggleAns(this, 'exam')">Show Exam Answer</button>
+        <button class="btn-detail" onclick="toggleAns(this, 'detail')">Show Conceptual Explanation</button>
+    </div>
+    <div class="answer-box exam-answer">
+        <strong>Answer:</strong><br>
+        The <strong>Adiabatic</strong> curve is steeper.
+        <br><br>
+        <strong>Mathematical Proof:</strong>
+        <ul>
+            <li>Slope of Isothermal (\(PV = k\)): \[ \text{Slope} = -\frac{P}{V} \]</li>
+            <li>Slope of Adiabatic (\(PV^{\gamma} = k\)): \[ \text{Slope} = -\gamma \left(\frac{P}{V}\right) \]</li>
+        </ul>
+        Since \(\gamma\) (Gamma) is always \(> 1\), the adiabatic slope is larger (more negative).
+    </div>
+    <div class="answer-box detail-answer">
+        <strong>Visual Concept:</strong><br>
+        In an Isothermal expansion, you keep adding heat to keep the temperature steady. The pressure drops slowly.
+        <br><br>
+        In an Adiabatic expansion, no heat is added. The gas uses its own energy to expand, so it <strong>cools down rapidly</strong>. Because it gets cold, the pressure crashes down much faster. Hence, a steeper drop.
+    </div>
+</div>
+
+<!-- Question: Relation of dU/dV (HOW THE HELL DID I FORGET THIS? YOU! YOU CASUED WASTAGE OF MY PRECIOUS TIME! -->
+<div class="question-card">
+    <div class="question-text">10. What is the relation of \( \frac{dU}{dV} \)? (Internal Pressure)</div>
+    <div class="btn-container">
+        <button class="btn-exam" onclick="toggleAns(this, 'exam')">Show Exam Answer</button>
+        <button class="btn-detail" onclick="toggleAns(this, 'detail')">Show Conceptual Explanation</button>
+    </div>
+    <div class="answer-box exam-answer">
+        <strong>Answer:</strong><br>
+        The quantity \( \left( \frac{\partial U}{\partial V} \right)_T \) is known as <strong>Internal Pressure</strong>. It measures how Internal Energy changes when Volume changes at constant temperature.
+        <br><br>
+        <strong>1. General Formula (Thermodynamic Equation of State):</strong>
+        \[ \left( \frac{\partial U}{\partial V} \right)_T = T \left( \frac{\partial P}{\partial T} \right)_V - P \]
+        <br>
+        <strong>2. For an Ideal Gas:</strong>
+        \[ \left( \frac{\partial U}{\partial V} \right)_T = 0 \]
+        This proves that the internal energy of an ideal gas depends <strong>only</strong> on Temperature, not Volume.
+        <br><br>
+        <strong>3. For a Real Gas (Van der Waals):</strong>
+        \[ \left( \frac{\partial U}{\partial V} \right)_T = \frac{an^2}{V^2} \]
+        (Where 'a' represents the magnitude of intermolecular forces).
+    </div>
+    <div class="answer-box detail-answer">
+        <strong>Concept (Magnets vs. Marbles):</strong><br>
+        Imagine molecules are magnets.
+        <ul>
+            <li><strong>Real Gas (Magnets):</strong> If you pull magnets apart (increase Volume), you have to fight the attraction. You spend energy doing this. So, the system's energy changes. (\( \neq 0 \))</li>
+            <li><strong>Ideal Gas (Marbles):</strong> Marbles don't attract each other. If you move them further apart, no energy is spent or gained. The energy stays exactly the same. (\( = 0 \))</li>
+        </ul>
+    </div>
+</div>
+
+<script>
+    function toggleAns(btn, type) {
+        const card = btn.closest('.question-card');
+        const examBox = card.querySelector('.exam-answer');
+        const detailBox = card.querySelector('.detail-answer');
+
+        if(type === 'exam') {
+            if(examBox.style.display === 'block') {
+                examBox.style.display = 'none';
+                btn.textContent = 'Show Exam Answer';
+            } else {
+                examBox.style.display = 'block';
+                if(detailBox) detailBox.style.display = 'none';
+                btn.textContent = 'Hide Exam Answer';
+                if(card.querySelector('.btn-detail')) {
+                    card.querySelector('.btn-detail').textContent = 'Show Conceptual Explanation';
+                }
+            }
+        } 
+        else if(type === 'detail') {
+            if(detailBox.style.display === 'block') {
+                detailBox.style.display = 'none';
+                btn.textContent = 'Show Conceptual Explanation';
+            } else {
+                detailBox.style.display = 'block';
+                examBox.style.display = 'none';
+                btn.textContent = 'Hide Conceptual Explanation';
+                card.querySelector('.btn-exam').textContent = 'Show Exam Answer';
+            }
+        }
+    }
+</script>
+
+</body>
+</html>

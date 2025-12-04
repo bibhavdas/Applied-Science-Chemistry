@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Topic 1: Chemical Kinetics</title>
+    
+    <!-- LOAD MATHJAX (This script converts the formulas into beautiful math) -->
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-blue: #3498db;
+            --accent-green: #27ae60;
+            --bg-light: #f4f6f7;
+            --text-dark: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: var(--bg-light);
+        }
+
+        h2.topic-header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 15px 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .question-card {
+            background: white;
+            border-left: 5px solid var(--accent-blue);
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .question-text {
+            font-weight: 700;
+            font-size: 1.2em;
+            margin-bottom: 20px;
+            color: #2c3e50;
+        }
+
+        .btn-container {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        button {
+            border: none;
+            padding: 10px 20px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: transform 0.2s, box-shadow 0.2s;
+            font-size: 0.95em;
+        }
+
+        button:active {
+            transform: scale(0.98);
+        }
+
+        .btn-exam {
+            background-color: var(--accent-blue);
+            color: white;
+            box-shadow: 0 4px 10px rgba(52, 152, 219, 0.3);
+        }
+
+        .btn-detail {
+            background-color: var(--accent-green);
+            color: white;
+            box-shadow: 0 4px 10px rgba(39, 174, 96, 0.3);
+        }
+
+        .answer-box {
+            display: none;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 15px;
+            font-size: 1em;
+            line-height: 1.7;
+        }
+
+        .exam-answer {
+            background-color: #f0f8ff;
+            border: 1px solid #cceeff;
+            color: #2c3e50;
+        }
+
+        .detail-answer {
+            background-color: #e8f8f5;
+            border: 1px solid #c3e6cb;
+            color: #1e8449;
+        }
+
+        /* Lists in answers */
+        ul { margin-top: 5px; margin-bottom: 5px; }
+        li { margin-bottom: 5px; }
+
+    </style>
+</head>
+<body>
+
+<h2 class="topic-header">Topic 1: Chemical Kinetics</h2>
+
+<!-- Question 1 -->
+<div class="question-card">
+    <div class="question-text">1. Define the Molecularity of a reaction.</div>
+    <div class="btn-container">
+        <button class="btn-exam" onclick="toggleAns(this, 'exam')">Show Exam Answer</button>
+        <button class="btn-detail" onclick="toggleAns(this, 'detail')">Show Conceptual Explanation</button>
+    </div>
+    <div class="answer-box exam-answer">
+        <strong>Answer:</strong><br>
+        Molecularity is defined as the number of reacting particles (atoms, ions, or molecules) that must collide <strong>simultaneously</strong> to bring about a chemical reaction.
+        <br><br>
+        Key points to remember:
+        <ul>
+            <li>It is a <strong>theoretical</strong> concept.</li>
+            <li>It is always a <strong>whole number</strong> (1, 2, 3). It cannot be zero or a fraction.</li>
+            <li>We get this number from the reaction mechanism, not experiments.</li>
+        </ul>
+    </div>
+    <div class="answer-box detail-answer">
+        <strong>Why is this tricky?</strong><br>
+        Think of a car crash. 
+        <ul>
+            <li><strong>Unimolecular:</strong> A car falls apart on its own (1 car involved).</li>
+            <li><strong>Bimolecular:</strong> Two cars crash into each other (2 cars involved).</li>
+            <li><strong>Trimolecular:</strong> Three cars crash exactly at the same split second (3 cars involved).</li>
+        </ul>
+        It is very rare for 3 cars to hit at the exact same moment, which is why molecularity greater than 3 is extremely rare.
+    </div>
+</div>
+
+<!-- Question 2 -->
+<div class="question-card">
+    <div class="question-text">2. Write the Arrhenius Equation and explain the terms.</div>
+    <div class="btn-container">
+        <button class="btn-exam" onclick="toggleAns(this, 'exam')">Show Exam Answer</button>
+    </div>
+    <div class="answer-box exam-answer">
+        <strong>Answer:</strong><br>
+        The Arrhenius equation describes the relationship between the Rate Constant (\(k\)) and Temperature (\(T\)).
+        <br><br>
+        <strong>Formula:</strong> 
+        \[ k = A e^{-E_a/RT} \]
+        <br>
+        <strong>Terms Explained:</strong>
+        <ul>
+            <li>\(k\): Rate constant (How fast the reaction is).</li>
+            <li>\(A\): Arrhenius Factor (or Frequency Factor) - represents the frequency of collisions.</li>
+            <li>\(E_a\): Activation Energy (The energy barrier).</li>
+            <li>\(R\): Gas Constant.</li>
+            <li>\(T\): Temperature (in Kelvin).</li>
+        </ul>
+    </div>
+</div>
+
+<!-- Question 3 -->
+<div class="question-card">
+    <div class="question-text">3. What is Activation Energy (\(E_a\))?</div>
+    <div class="btn-container">
+        <button class="btn-exam" onclick="toggleAns(this, 'exam')">Show Exam Answer</button>
+        <button class="btn-detail" onclick="toggleAns(this, 'detail')">Show Conceptual Explanation</button>
+    </div>
+    <div class="answer-box exam-answer">
+        <strong>Answer:</strong><br>
+        Activation Energy (\(E_a\)) is the <strong>minimum extra amount of energy</strong> that reactant molecules must absorb to cross the energy barrier and turn into products.
+        <br><br>
+        Only molecules that possess energy equal to or greater than \(E_a\) can react effectively.
+    </div>
+    <div class="answer-box detail-answer">
+        <strong>Concept:</strong><br>
+        Imagine you are trying to roll a heavy stone over a hill.
+        <br>
+        Even if the ground on the other side is lower, you first have to push the stone UP to the peak.
+        <br><br>
+        That effort to reach the "peak" is Activation Energy. If you don't push hard enough to reach the top, the stone rolls back (no reaction).
+    </div>
+</div>
+
+<!-- Question 4 -->
+<div class="question-card">
+    <div class="question-text">4. Differentiate between Order and Molecularity.</div>
+    <div class="btn-container">
+        <button class="btn-exam" onclick="toggleAns(this, 'exam')">Show Exam Answer</button>
+    </div>
+    <div class="answer-box exam-answer">
+        <strong>Answer:</strong><br>
+        <table border="1" cellpadding="10" style="border-collapse: collapse; width: 100%; border-color: #ddd;">
+            <tr style="background-color: #eaf6ff;">
+                <th>Molecularity</th>
+                <th>Order of Reaction</th>
+            </tr>
+            <tr>
+                <td>It is a <strong>Theoretical</strong> concept.</td>
+                <td>It is an <strong>Experimental</strong> quantity.</td>
+            </tr>
+            <tr>
+                <td>It is always a <strong>Whole Number</strong> (1, 2, 3).</td>
+                <td>It can be a <strong>Fraction</strong>, Zero, or Whole number.</td>
+            </tr>
+            <tr>
+                <td>It is the number of colliding species in a step.</td>
+                <td>It is the sum of powers in the rate law expression.</td>
+            </tr>
+        </table>
+    </div>
+</div>
+
+<!-- Question 5 -->
+<div class="question-card">
+    <div class="question-text">5. What is a pseudo first order reaction? (Eg: Hydrolysis of Ester)</div>
+    <div class="btn-container">
+        <button class="btn-exam" onclick="toggleAns(this, 'exam')">Show Exam Answer</button>
+        <button class="btn-detail" onclick="toggleAns(this, 'detail')">Show Conceptual Explanation</button>
+    </div>
+    <div class="answer-box exam-answer">
+        <strong>Answer:</strong><br>
+        A Pseudo First Order reaction is a reaction that looks like a 2nd order reaction (requiring two reactants) but <strong>behaves like a 1st order reaction</strong>.
+        <br><br>
+        This happens when one of the reactants is present in <strong>large excess</strong>, so its concentration remains effectively constant.
+        <br><br>
+        <strong>Example: Acid Hydrolysis of Ethyl Acetate</strong><br>
+        \[ \text{CH}_3\text{COOC}_2\text{H}_5 + \text{H}_2\text{O (Excess)} \xrightarrow{\text{H}^+} \text{CH}_3\text{COOH} + \text{C}_2\text{H}_5\text{OH} \]
+        <br>
+        Here, Rate \(= k[\text{CH}_3\text{COOC}_2\text{H}_5]\). It does not depend on \([\text{H}_2\text{O}]\).
+    </div>
+    <div class="answer-box detail-answer">
+        <strong>Analogy:</strong><br>
+        Imagine measuring how fast people enter a concert. Speed depends on: (Number of People) × (Number of Tickets).
+        <br><br>
+        If you have 5 people and <strong>10 Million tickets</strong>:
+        <br>
+        The number of tickets is so huge (Excess) that taking away 5 tickets doesn't change the total count meaningfully. The speed of entry is <em>only</em> limited by the number of people.
+        <br><br>
+        In the chemical example, Water is the "tickets" (Excess).
+    </div>
+</div>
+
+<!-- Question 6 -->
+<div class="question-card">
+    <div class="question-text">6. Justify or Criticize: "Reaction 1 & 2 are each 1st order. \(k_1 > k_2\). Therefore, rate \(r_1 > r_2\)."</div>
+    <div class="btn-container">
+        <button class="btn-exam" onclick="toggleAns(this, 'exam')">Show Exam Answer</button>
+        <button class="btn-detail" onclick="toggleAns(this, 'detail')">Show Conceptual Explanation</button>
+    </div>
+    <div class="answer-box exam-answer">
+        <strong>Answer:</strong><br>
+        <strong>Criticize (False).</strong>
+        <br><br>
+        The rate of a reaction depends on both the rate constant (\(k\)) AND the concentration of the reactant (\([A]\)).
+        \[ \text{Rate} = k \times [A] \]
+        <br>
+        Even if \(k_1\) is very large, if the concentration of the reactant for Reaction 1 is very low, the rate \(r_1\) could still be smaller than \(r_2\).
+    </div>
+    <div class="answer-box detail-answer">
+        <strong>Analogy:</strong><br>
+        Think of \(k\) as the <strong>Engine Power</strong> and Concentration as the <strong>Fuel</strong>.
+        <br><br>
+        <ul>
+            <li><strong>Car 1:</strong> Ferrari Engine (High \(k\)) but empty gas tank (Low Concentration).</li>
+            <li><strong>Car 2:</strong> Scooter Engine (Low \(k\)) but full gas tank (High Concentration).</li>
+        </ul>
+        <br>
+        Car 2 will actually move (higher rate), while Car 1 sits still. Just having a Ferrari engine isn't enough!
+    </div>
+</div>
+
+<!-- Question 7 -->
+<div class="question-card">
+    <div class="question-text">7. How to solve Arrhenius numericals (Finding \(E_a\) with 2 temperatures)?</div>
+    <div class="btn-container">
+        <button class="btn-exam" onclick="toggleAns(this, 'exam')">Show Exam Answer</button>
+    </div>
+    <div class="answer-box exam-answer">
+        <strong>Answer:</strong><br>
+        When given two temperatures (\(T_1, T_2\)) and two rate constants (\(k_1, k_2\)), use the logarithmic form of the Arrhenius equation:
+        <br><br>
+        \[ \log \left( \frac{k_2}{k_1} \right) = \frac{E_a}{2.303 R} \left[ \frac{T_2 - T_1}{T_1 T_2} \right] \]
+        <br>
+        <strong>Steps:</strong>
+        <ol>
+            <li>Identify \(T_1, T_2\) and \(k_1, k_2\).</li>
+            <li>Use \(R = 8.314 \, \text{J K}^{-1} \text{mol}^{-1}\).</li>
+            <li>Solve for \(E_a\).</li>
+        </ol>
+    </div>
+</div>
+
+<script>
+    function toggleAns(btn, type) {
+        const card = btn.closest('.question-card');
+        const examBox = card.querySelector('.exam-answer');
+        const detailBox = card.querySelector('.detail-answer');
+
+        // Close everything first within this card to reset
+        if(type === 'exam') {
+            if(examBox.style.display === 'block') {
+                examBox.style.display = 'none';
+                btn.textContent = 'Show Exam Answer';
+            } else {
+                examBox.style.display = 'block';
+                if(detailBox) detailBox.style.display = 'none';
+                btn.textContent = 'Hide Exam Answer';
+                if(card.querySelector('.btn-detail')) {
+                    card.querySelector('.btn-detail').textContent = 'Show Conceptual Explanation';
+                }
+            }
+        } 
+        else if(type === 'detail') {
+            if(detailBox.style.display === 'block') {
+                detailBox.style.display = 'none';
+                btn.textContent = 'Show Conceptual Explanation';
+            } else {
+                detailBox.style.display = 'block';
+                examBox.style.display = 'none';
+                btn.textContent = 'Hide Conceptual Explanation';
+                card.querySelector('.btn-exam').textContent = 'Show Exam Answer';
+            }
+        }
+    }
+</script>
+
+</body>
+</html>
